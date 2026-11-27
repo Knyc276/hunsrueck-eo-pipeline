@@ -1,0 +1,18 @@
+name: eo-pipeline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pystac-client
+  - odc-stac
+  - xarray
+  - rioxarray
+  - geopandas
+  - rasterio
+  - shapely
+  - pyproj
+  - matplotlib
+  - jupyter
+  - pytest
+  - zarr
+  - pyarrow
